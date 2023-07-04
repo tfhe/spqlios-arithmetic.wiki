@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="177.42696mm"
+   height="102.59492mm"
+   viewBox="0 0 177.42696 102.59492"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (1:1.2.2+202305151915+b0a8486541)"
+   sodipodi:docname="lib-map.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.5946522"
+     inkscape:cx="341.37602"
+     inkscape:cy="147.14484"
+     inkscape:window-width="933"
+     inkscape:window-height="672"
+     inkscape:window-x="190"
+     inkscape:window-y="27"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2">
+    <marker
+       style="overflow:visible"
+       id="marker1553"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="TriangleStart"
+       markerWidth="5.3244081"
+       markerHeight="6.155385"
+       viewBox="0 0 5.3244081 6.1553851"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path1551" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="TriangleStart"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="TriangleStart"
+       markerWidth="5.3244081"
+       markerHeight="6.155385"
+       viewBox="0 0 5.3244081 6.1553851"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-12.524336,-12.972929)">
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="41.335724"
+       y="15.527041"
+       id="text790"><tspan
+         sodipodi:role="line"
+         id="tspan788"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="41.335724"
+         y="15.527041">znx32</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#999999;stroke:none;stroke-width:0.47625"
+       x="66.206581"
+       y="15.527041"
+       id="text961"><tspan
+         sodipodi:role="line"
+         id="tspan959"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#999999;stroke:none;stroke-width:0.47625"
+         x="66.206581"
+         y="15.527041">znx64</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="91.077438"
+       y="15.527041"
+       id="text965"><tspan
+         sodipodi:role="line"
+         id="tspan963"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="91.077438"
+         y="15.527041">tnx32</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#999999;stroke:none;stroke-width:0.47625"
+       x="119.65244"
+       y="15.527041"
+       id="text969"><tspan
+         sodipodi:role="line"
+         id="tspan967"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#999999;stroke:none;stroke-width:0.47625"
+         x="119.65244"
+         y="15.527041">tnx64</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#999999;stroke:none;stroke-width:0.47625"
+       x="16.994034"
+       y="15.527041"
+       id="text1027"><tspan
+         sodipodi:role="line"
+         id="tspan1025"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#999999;stroke:none;stroke-width:0.47625"
+         x="16.994034"
+         y="15.527041">rnx64</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="49.273232"
+       y="49.393738"
+       id="text1031"><tspan
+         sodipodi:role="line"
+         id="tspan1029"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="49.273232"
+         y="49.393738">cplx (coeffs)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="77.848259"
+       y="49.393738"
+       id="text1035"><tspan
+         sodipodi:role="line"
+         id="tspan1033"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="77.848259"
+         y="49.393738">reim (coeffs)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="49.273232"
+       y="82.73127"
+       id="text1039"><tspan
+         sodipodi:role="line"
+         id="tspan1037"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="49.273232"
+         y="82.73127">cplx (fftvec)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="77.848259"
+       y="82.73127"
+       id="text1043"><tspan
+         sodipodi:role="line"
+         id="tspan1041"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="77.848259"
+         y="82.73127">reim (fftvec)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="33.927383"
+       y="115.01046"
+       id="text1047"><tspan
+         sodipodi:role="line"
+         id="tspan1045"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="33.927383"
+         y="115.01046">reim4 (fftvec)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#999999;stroke:none;stroke-width:0.47625"
+       x="100.60244"
+       y="115.01046"
+       id="text1051"><tspan
+         sodipodi:role="line"
+         id="tspan1049"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#999999;stroke:none;stroke-width:0.47625"
+         x="100.60244"
+         y="115.01046">reim8 (fftvec)</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.476;stroke-dasharray:none;marker-end:url(#TriangleStart)"
+       d="M 44.675478,51.387878 V 77.130976"
+       id="path1053" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="-65.427505"
+       y="42.288227"
+       id="text1276"
+       transform="rotate(-90)"><tspan
+         sodipodi:role="line"
+         id="tspan1274"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="-65.427505"
+         y="42.288227">cplx_fft</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.476;stroke-dasharray:none;marker-end:url(#TriangleStart)"
+       d="M 52.696135,78.821288 V 53.07819"
+       id="path1280" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="64.781662"
+       y="-55.083382"
+       id="text1284"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         id="tspan1282"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="64.781662"
+         y="-55.083382">cplx_ifft</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.476;stroke-dasharray:none;marker-end:url(#TriangleStart)"
+       d="M 73.250494,51.387878 V 77.130976"
+       id="path1292" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="-65.427505"
+       y="70.863251"
+       id="text1296"
+       transform="rotate(-90)"><tspan
+         sodipodi:role="line"
+         id="tspan1294"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="-65.427505"
+         y="70.863251">reim_fft</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.476;stroke-dasharray:none;marker-end:url(#TriangleStart)"
+       d="M 81.271151,78.821288 V 53.07819"
+       id="path1298" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="64.781662"
+       y="-83.658409"
+       id="text1302"
+       transform="rotate(90)"><tspan
+         sodipodi:role="line"
+         id="tspan1300"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="64.781662"
+         y="-83.658409">reim_ifft</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.476;stroke-dasharray:none;marker-start:url(#marker1553);marker-end:url(#TriangleStart)"
+       d="m 40.442142,17.52119 6.35,25.213932"
+       id="path1364"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.476;stroke-dasharray:none;marker-start:url(#marker1553);marker-end:url(#TriangleStart)"
+       d="M 90.183809,17.52119 52.612975,42.735122"
+       id="path1417"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476001;stroke-dasharray:0.476001, 0.476001;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#marker1553)"
+       d="M 118.68152,17.437242 55.967881,43.433312"
+       id="path1486"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476001;stroke-dasharray:0.476001, 0.476001;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#marker1553)"
+       d="m 64.706477,17.437242 -15.0886,24.40857"
+       id="path1599"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476001;stroke-dasharray:0.476001, 0.476001;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#marker1553)"
+       d="m 17.081477,17.437242 26.1864,25.99607"
+       id="path1605"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.476;stroke-dasharray:none;marker-start:url(#marker1553);marker-end:url(#TriangleStart)"
+       d="M 46.425443,84.952038 33.196276,108.57847"
+       id="path1611"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476001;stroke-dasharray:0.476001, 0.476001;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#marker1553)"
+       d="m 51.47733,85.170618 45.2364,23.879412"
+       id="path1757"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="41.335724"
+       y="15.527041"
+       id="text1805"><tspan
+         sodipodi:role="line"
+         id="tspan1803"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="41.335724"
+         y="15.527041">znx32</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#999999;stroke:none;stroke-width:0.47625"
+       x="66.206581"
+       y="15.527041"
+       id="text1809"><tspan
+         sodipodi:role="line"
+         id="tspan1807"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#999999;stroke:none;stroke-width:0.47625"
+         x="66.206581"
+         y="15.527041">znx64</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#000000;stroke:none;stroke-width:0.47625"
+       x="91.077438"
+       y="15.527041"
+       id="text1813"><tspan
+         sodipodi:role="line"
+         id="tspan1811"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.47625"
+         x="91.077438"
+         y="15.527041">tnx32</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#999999;stroke:none;stroke-width:0.47625"
+       x="119.65244"
+       y="15.527041"
+       id="text1817"><tspan
+         sodipodi:role="line"
+         id="tspan1815"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#999999;stroke:none;stroke-width:0.47625"
+         x="119.65244"
+         y="15.527041">tnx64</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;fill:#999999;stroke:none;stroke-width:0.47625"
+       x="16.994034"
+       y="15.527041"
+       id="text1821"><tspan
+         sodipodi:role="line"
+         id="tspan1819"
+         style="font-size:3.52778px;text-align:center;text-anchor:middle;fill:#999999;stroke:none;stroke-width:0.47625"
+         x="16.994034"
+         y="15.527041">rnx64</tspan></text>
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476;stroke-dasharray:0.476, 0.476;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#TriangleStart)"
+       d="M 43.087975,17.52119 74.308809,42.735122"
+       id="path1823"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476;stroke-dasharray:0.476, 0.476;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#TriangleStart)"
+       d="m 92.829642,17.52119 -12.7,25.213932"
+       id="path1825"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476001;stroke-dasharray:0.476001, 0.476001;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#marker1553)"
+       d="M 121.32735,17.437242 83.484548,43.433312"
+       id="path1827"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476001;stroke-dasharray:0.476001, 0.476001;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#marker1553)"
+       d="m 67.35231,17.437242 9.782234,24.40857"
+       id="path1829"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476001;stroke-dasharray:0.476001, 0.476001;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#marker1553)"
+       d="m 19.72731,17.437242 51.057234,25.99607"
+       id="path1831"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476001;stroke-dasharray:0.476001, 0.476001;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#marker1553)"
+       d="m 81.110665,85.170618 18.2489,23.879412"
+       id="path1969"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#cccccc;stroke-width:0.476001;stroke-dasharray:0.476001, 0.476001;stroke-dashoffset:0;marker-start:url(#TriangleStart);marker-end:url(#marker1553)"
+       d="m 76.877329,85.170618 -38.9011,23.879412"
+       id="path1975"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52777px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.476001;stroke-dasharray:none;stroke-dashoffset:0"
+       x="153.32776"
+       y="33.138184"
+       id="text2089"><tspan
+         sodipodi:role="line"
+         id="tspan2087"
+         style="fill:#000000;stroke:none;stroke-width:0.476;stroke-dasharray:none"
+         x="153.32776"
+         y="33.138184">Coeffs space  operationss</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52777px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.476001;stroke-dasharray:none;stroke-dashoffset:0"
+       x="153.32776"
+       y="37.900688"
+       id="text2093"><tspan
+         sodipodi:role="line"
+         id="tspan2091"
+         style="fill:#000000;stroke:none;stroke-width:0.476;stroke-dasharray:none"
+         x="153.32776"
+         y="37.900688">(conversions, rounding, normalizations)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52777px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.476001;stroke-dasharray:none;stroke-dashoffset:0"
+       x="153.32776"
+       y="63.300713"
+       id="text2097"><tspan
+         sodipodi:role="line"
+         id="tspan2095"
+         style="fill:#000000;stroke:none;stroke-width:0.476;stroke-dasharray:none"
+         x="153.32776"
+         y="63.300713">complex FFT/iFFT</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52777px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.476001;stroke-dasharray:none;stroke-dashoffset:0"
+       x="153.32776"
+       y="68.063217"
+       id="text2101"><tspan
+         sodipodi:role="line"
+         id="tspan2099"
+         style="fill:#000000;stroke:none;stroke-width:0.476;stroke-dasharray:none"
+         x="153.32776"
+         y="68.063217">(in place, not normalized)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52777px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.476001;stroke-dasharray:none;stroke-dashoffset:0"
+       x="153.32776"
+       y="92.404907"
+       id="text2105"><tspan
+         sodipodi:role="line"
+         id="tspan2103"
+         style="fill:#000000;stroke:none;stroke-width:0.476;stroke-dasharray:none"
+         x="153.32776"
+         y="92.404907">FFTvec space operations</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52777px;text-align:center;text-anchor:middle;fill:#000000;stroke:none;stroke-width:0.476001;stroke-dasharray:none;stroke-dashoffset:0"
+       x="153.32776"
+       y="97.167412"
+       id="text2109"><tspan
+         sodipodi:role="line"
+         id="tspan2107"
+         style="fill:#000000;stroke:none;stroke-width:0.476;stroke-dasharray:none"
+         x="153.32776"
+         y="97.167412">(conversions, multiplications, innerproducts)</tspan></text>
+  </g>
+</svg>
