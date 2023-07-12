@@ -17,7 +17,7 @@ The fft vector of $m$ evaluations of $P$ are presented in fracrevbit order: if t
 ```
 where $`(\textrm{frb}_k)_{k\in\mathbb{N}}`$ is the fracrevbit sequence $(0,1/2,1/4,3/4,\dots)$. More generally, if the bits of $k$ are $k=\sum_{p\geq 0} e_i.2^i$, then $`\textrm{frb}_k=\sum_{p\geq 0} e_i.2^{-i}`$.
 
-By extension, if $Q(X)$ is a real polynomial modulo $ X^N+1 $ where $N=2m$: 
+By extension, if $Q(X)$ is a real polynomial modulo $X^N+1$ where $N=2m$: 
 $$Q(X)=a_0+a_1.X+...+a_{N-1}X^{N-1} \mod X^N+1$$
 $Q$ is (uniquely and isomorphically) identified to the complex polynomial $P(X) = Q(X) \mod X^m-i$ of half degree, whose coefficients are $c_k = a_k + i. a_{k+m}$. The FFT on $P$ and $Q$ are identical and correspond to the vector of evaluations on the same list of roots of unity. The iFFT recovers the $m$ coefficients of $P$, and from there, we deduce the $N$ coefficients of  $Q$ by extracting the real and imaginary parts.
 
@@ -68,4 +68,4 @@ The `tnx32` and `tnx64` layouts represents the coefficients of an polynomial mod
 
 Forward conversions to `reim/cplx` are exact from `tnx32` and retains at most 52 bits of precision for `tnx64`.
 
-Backwards conversion require a static guarantee by the programmer on the overhead (i.e. bound after the optional division): overhead <= 18 are efficient, an overhead of 20 can retain at most 32 bits of fractional precision, and an overhead of 52 provides would lose all the bits and be completely useless.
+Backwards conversion require a static guarantee by the programmer on the overhead (i.e. bound after the optional division): overhead <= 18 bits are efficient, an overhead of 20 bits can retain at most 32 bits of fractional precision, on the other hand, an overhead of 52 bits would lose all the bits and be completely useless.
