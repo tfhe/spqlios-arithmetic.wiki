@@ -2,7 +2,7 @@
 
 ## FFT processor layouts (cplx and reim)
 
-FFT and iFFT algorithms is carried-out in place on one of the FFT processors layouts: `cplx` or `reim`. The iFFT algorithm is non normalized, so if we run FFT then iFFT, one obtains \(m\) times the original vector. 
+FFT and iFFT algorithms is carried-out in place on one of the FFT processors layouts: `cplx` or `reim`. The iFFT algorithm is non normalized, so if we run FFT then iFFT, one obtains $m$ times the original vector. 
 
 The `cplx` and `reim` layouts are both used to represent vectors of complex numbers; in the `cplx` layout, each complex element is a contiguous pair of floats (`float64[2]`), whereas in the `reim` layout, we have one contiguous array of with all the real parts followed by one contiguous array with all the imaginary parts.
 
@@ -24,10 +24,10 @@ By extension, if \(Q(X)\) is a real polynomial modulo \( X^N+1 \) where \(N=2m\)
 The cplx layout is the classical representation for vector of complex numbers: one complex element is  represented by the `cplx = float64[2]` pair `(real,imag)`. A vector of `m` complex elements has layout cplx[m].
 
 For a complex polynomial, the float64 coefficients are presented in order:
-\[ [Re(c_0), Im(c_0), \dots, Re(c_{m-1}),Im(c_{m-1})] \].
+\[ [Re(c_0), Im(c_0), \dots, Re(c_{m-1}),Im(c_{m-1})]. \]
 
 For a real polynomial, the float64 coefficients are presented in order:
-\[ [a_0, a_m, a_1, a_{m+1},\dots, a_{m-1},a_{2m-1}] \].
+\[ [a_0, a_m, a_1, a_{m+1},\dots, a_{m-1},a_{2m-1}]. \]
 
 Evaluations are in fracrevbits order described above, each complex evaluation comes as a (real,imag) pair.
 
