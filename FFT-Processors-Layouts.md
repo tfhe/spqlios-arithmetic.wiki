@@ -15,7 +15,7 @@ The fft vector of $m$ evaluations of $P$ are presented in fracrevbit order: if t
 ```math
 [P(\omega), P(\omega+\exp(2i\pi.\textrm{frb}_{1}), \dots, P(\omega+\exp(2i\pi.\textrm{frb}_{m-1}) ]
 ```
-where $(\textrm{frb}_k)_{k\in\mathbb{N}}$ is the fracrevbit sequence $(0,1/2,1/4,3/4,\dots)$. More generally, if $f$ has these bits $k=\sum_{p\geq 0} e_i.2^i$, then $`\textrm{frb}_k=\sum_{p\geq 0} e_i.2^{-i}`$.
+where $`(\textrm{frb}_k)_{k\in\mathbb{N}}`$ is the fracrevbit sequence $(0,1/2,1/4,3/4,\dots)$. More generally, if the bits of $k$ are $k=\sum_{p\geq 0} e_i.2^i$, then $`\textrm{frb}_k=\sum_{p\geq 0} e_i.2^{-i}`$.
 
 By extension, if $Q(X)$ is a real polynomial modulo $ X^N+1 $ where $N=2m$: 
 $$Q(X)=a_0+a_1.X+...+a_{N-1}X^{N-1} \mod X^N+1$$
