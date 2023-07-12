@@ -12,12 +12,12 @@ The complex coefficients of P are always presented in natural order
 $$[c_0, \dots, c_{m-1}]$$
 
 The fft vector of $m$ evaluations of $P$ are presented in fracrevbit order: if the first element is $P(\omega)$ on the base root $\omega$, the evaluations order is:
-$$[P(\omega), P(\omega+\exp(2i\pi.\textrm{frb}_{1}), \dots, P(\omega+\exp(2i\pi.\textrm{frb}_{m-1}) ]$$
+`$$[P(\omega), P(\omega+\exp(2i\pi.\textrm{frb}_{1}), \dots, P(\omega+\exp(2i\pi.\textrm{frb}_{m-1}) ]$$`
 where $ (\textrm{frb}_k)_{k\in\mathbb{N}} $ is the fracrevbit sequence $(0,1/2,1/4,3/4,\dots)$. More generally, if $f$ has these bits $k=\sum_{p\geq 0} e_i.2^i$, then $\textrm{frb}_k=\sum_{p\geq 0} e_i.2^{-i}$.
 
 By extension, if $Q(X)$ is a real polynomial modulo $ X^N+1 $ where $N=2m$: 
 $$Q(X)=a_0+a_1.X+...+a_{N-1}X^{N-1} \mod X^N+1$$
-$Q$ is (uniquely and isomorphically) identified to the complex polynomial $P(X) = Q(X) \mod X^m-i$ of half degree, whose coefficients are $ c_k = a_k + i. a_{k+m} $. The FFT on $P$ and $Q$ are identical and correspond to the vector of evaluations on the same list of roots of unity. The iFFT recovers the $m$ coefficients of $P$, and from there, we deduce the $N$ coefficients of  $Q$ by extracting the real and imaginary parts.
+$Q$ is (uniquely and isomorphically) identified to the complex polynomial $P(X) = Q(X) \mod X^m-i$ of half degree, whose coefficients are $c_k = a_k + i. a_{k+m}$. The FFT on $P$ and $Q$ are identical and correspond to the vector of evaluations on the same list of roots of unity. The iFFT recovers the $m$ coefficients of $P$, and from there, we deduce the $N$ coefficients of  $Q$ by extracting the real and imaginary parts.
 
 ### cplx layout (adjacent layout)
 
