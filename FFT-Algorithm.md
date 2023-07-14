@@ -26,8 +26,8 @@ There are many interesting properties we can derive from this figure:
 
 * On the first layer $(\ell=0,k=0)$,  $(u_{0,0,0},\dots,u_{0,m-1,0})$ happen to be the $m$ coefficients of $P$ in natural order, which are the inputs of the FFT.
 * On the last layer $(\ell=\log_2(m),j=0)$, $(u_{\log_2(m),0,0},\dots,u_{\log_2(m),0,m-1})$ happen to be the $m$ evaluations of $P$ in fracrevbit order, which are the outputs of the FFT.
-* There is a nice recurrence formula to compute layer $\ell+1$ out of the previous one: 
-```math (u_{\ell+1,2k,j},u_{\ell+1,2k+1,j}) = \textrm{twiddle}(u_{\ell,k,j},u_{\ell,k,j+m/2^{\ell+1}},\omega_{\ell+1,2k})
-```
-This means that the total number of twiddles is $m\log_2(m)/2$ and that only the current layer needs to reside in memory.
+* There is a nice recurrence formula to compute layer $\ell+1$ out of the previous one:
+  ```math (u_{\ell+1,2k,j},u_{\ell+1,2k+1,j}) =    \textrm{twiddle}(u_{\ell,k,j},u_{\ell,k,j+m/  2^{\ell+1}},\omega_{\ell+1,2k})
+  ```
+  This means that the total number of twiddles is  $m\log_2(m)/2$ and that only the current layer needs to reside in memory.
 * The twiddle formula allow to update the layer in place, and in a mostly sequential manner in memory.
