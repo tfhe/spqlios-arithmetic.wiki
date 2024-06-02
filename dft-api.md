@@ -1,9 +1,12 @@
 # SLQLios DFT api
 
-The DFT api supports DFT/iDFT mod $X^N+1$ where N is a power of two, as well as coefficient-wise add-mul in DFT space.
+The DFT api supports DFT/iDFT mod $X^N+1$ where $N$ is a power of two, as well as coefficient-wise add-mul in DFT space.
+
+Here, DFT means either real/complex FFT, or NTT modulo a fixed modulus.
+
 Many FHE and other post-quantum lattice constructions can be expressed solely on those operations. 
 
-Mathematically, DFT, iDFT and addmul are sufficient to reach the best asymptotic complexity, but from an engineering point of view, such constructions may result in a tremendous amounts of tiny library calls, and also a bottleneck in memory bandwidth. 
+Mathematically, even-though DFT, iDFT and addmul are sufficient to reach the best asymptotic complexity, from an engineering point of view, such constructions may result in a tremendous amounts of tiny library calls, and also to bottlenecks in memory bandwidth. If this happens in your project, you may consider using the higher-level arithmetic layers.
 
 ## Summary of the DFT API's main module
 
@@ -75,7 +78,9 @@ void reim_to_tnx_simple(uint32_t m, double divisor, uint32_t log2overhead,
 
 ### NTT modulo Q120
 
-Negacyclic NTT is supported modulo a fixed modulus `Q120 = Q1.Q2.Q3.Q4`  where $Q_1=2^{30}-2.2^{17}+1$,  $Q_2=2^{30}-17.2^{17}+1$, $Q_3=2^{30}-23.2^{17}+1$, $Q_4=2^{30}-42.2^{17}+1$.
+Negacyclic NTT is supported modulo a fixed modulus `Q120 = Q1.Q2.Q3.Q4`  where 
+
+$\begin{array}{l} Q_1=2^{30}-2.2^{17}+1\\ Q_2=2^{30}-17.2^{17}+1\\  Q_3=2^{30}-23.2^{17}+1 \\ Q_4=2^{30}-42.2^{17}+1 \end{array}$
 
 Most of the API calls are presented in layout `q120b`, where each number modulo `x` Q120 is represented non-uniquely by four `uint64_t`:  `(x1,x2,x3,x4)` s.t. `xi mod Qi = x mod Qi`.
 
@@ -90,11 +95,11 @@ void q120_del_intt_bb_precomp(q120_ntt_precomp* precomp);
 
 /** @brief computes a direct ntt in-place over data. */
 void q120_ntt_bb_avx2(const q120_ntt_precomp* const precomp, 
-                             q120b* const data);
+                      q120b* data);
 
 /** @brief computes an inverse ntt in-place over data. */
 void q120_intt_bb_avx2(const q120_ntt_precomp* const precomp, 
-                              q120b* const data);
+                       q120b* data);
 ```
 
 ### NTT modulo Q104 (TBD)

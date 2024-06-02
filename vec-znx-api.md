@@ -1,4 +1,4 @@
-# Spqlios-arithmetic library
+# Spqlios VEC_ZNX-arithmetic library
 
 The spqlios arithmetic library provides fast arithmetic over vectors of small integer polynomials. In particular, it provides fast (prepared) vector-matrix and vector-convolution powered by DFT (either FFT or NTT).
 
