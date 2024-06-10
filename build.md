@@ -31,7 +31,29 @@ In the opposite, libs and binaries built under the `MINGW64` or resp. `UCRT64` t
 
 #### Msys2 MINGW64 subsystem
 
-TODO?
+Install Msys2 at https://www.msys2.org/.
+
+Open MSYS2 MINGW64 Shell. Install the toolchain:
+```
+pacman -S mingw-w64-x86_64-toolchain
+```
+
+And then gtest and benchmark:
+
+```
+pacman -S mingw-w64-x86_64-gtest
+pacman -S mingw-w64-x86_64-benchmark
+```
+
+If you want to choose additional compile options (i.e. other installation folder, debug mode, tests), you need to run cmake manually and pass the desired options:
+```
+mkdir build
+cd build
+cmake ..
+ninja
+```
+
+To execute binaries in the ```build\test```, first copy ````spqlios/libspqlios.dll``` into in.
 
 #### Msys2 UCRT64 subsystem
 
