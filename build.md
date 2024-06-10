@@ -24,11 +24,16 @@ The available options are the following:
 
 ## Building for Windows
 
-### Compilation on msys2 (MINGW64 subsystem)
+### Compilation on msys2 
+
+The msys2 supports different subsystems: among them, `MSYS`,  `MINGW64`, and `UCRT64`. The first one is a lightweight linux-like subsystem (derived from cygwin), all libs and binaries built under the `MSYS` toolchain will be linked against `msys-2.dll`, and they are meant to be used inside that environment. 
+In the opposite, libs and binaries built under the `MINGW64` or resp. `UCRT64` toolchains will be linked against `msvcrt.dll` or resp. `ucrt.dll`, and can be released as standalone windows libs or programs. (more info about the subtle differences in https://www.msys2.org/docs/environments/)
+
+#### Msys2 MINGW64 subsystem
 
 TODO?
 
-### Compilation on msys2 (MSYS subsystem)
+#### Msys2 UCRT64 subsystem
 
 TODO?
 
