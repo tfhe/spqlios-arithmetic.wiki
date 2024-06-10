@@ -53,7 +53,7 @@ cmake ..
 ninja
 ```
 
-To execute binaries in the ```build\test```, first copy ````spqlios/libspqlios.dll``` into in.
+To execute binaries in the ```build\test```, first copy ```spqlios\libspqlios.dll``` into in.
 
 #### Msys2 UCRT64 subsystem
 
