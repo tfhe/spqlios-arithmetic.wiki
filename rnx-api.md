@@ -180,7 +180,7 @@ TNX32_APPROXDEC_GADGET* new_tnx32_approxdec_gadget(
 
 /** @brief new gadget: delete with delete_tnx32_approxdec_gadget */
 TNXDBL_APPROXDEC_GADGET* new_tnxdbl_approxdec_gadget(
-    const MOD_RNX* module           // N
+    const MOD_RNX* module,           // N
     uint64_t k, uint64_t ell        // base 2^K and size
 );
 
@@ -195,8 +195,7 @@ void vec_rnx_approxdec_from_tnx32(
     MOD_RNX* module,                                   // N
     const TNX32_APPROXDEC_GADGET* gadget,              // output base 2^K
     double* res, uint64_t res_size, uint64_t res_sl,   // res
-    const int32_t* a, uint64_t a_size, uint64_t a_sl,  // a
-    uint8_t* tmp_space                                 // scratch space
+    const int32_t* a, uint64_t a_size, uint64_t a_sl  // a
 );
 
 /** @brief sets res = gadget_decompose(a) */
@@ -204,8 +203,7 @@ void vec_rnx_approxdec_from_tnx32x2(
     const MOD_RNX* module,                             // N
     const TNX32X2_APPROXDEC_GADGET* gadget,            // output base 2^K
     double* res, uint64_t res_size, uint64_t res_sl,   // res
-    const int32_t* a, uint64_t a_size, uint64_t a_sl,  // a
-    uint8_t* tmp_space  // scratch space (size >= N)
+    const int32_t* a, uint64_t a_size, uint64_t a_sl  // a
 );
 
 /** @brief sets res = gadget_decompose(a) */
@@ -213,8 +211,7 @@ void vec_rnx_approxdec_from_tnxdbl(
     const MOD_RNX* module,                            // N
     const TNXDBL_APPROXDEC_GADGET* gadget,            // output base 2^K
     double* res, uint64_t res_size, uint64_t res_sl,  // res
-    const double* a, uint64_t a_size, uint64_t a_sl,  // a
-    uint8_t* tmp_space                                // scratch space
+    const double* a, uint64_t a_size, uint64_t a_sl  // a
 );
 ```
 
