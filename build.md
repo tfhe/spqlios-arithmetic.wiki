@@ -36,9 +36,10 @@ Install Msys2 at https://www.msys2.org/.
 Open MSYS2 MINGW64 Shell. Install the toolchain:
 ```
 pacman -S mingw-w64-x86_64-toolchain
+pacman -S mingw-w64-x86_64-cmake
 ```
 
-And then gtest and benchmark:
+And then gtest and benchmark (required only if `ENABLE_TESTING` is on):
 
 ```
 pacman -S mingw-w64-x86_64-gtest
