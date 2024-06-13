@@ -60,12 +60,25 @@ void vec_znx_normalize(MODULE*,                          // N
 1. Allocate the space for a pmat matrix to the right dimension
 
    ```c
-   /** @brief allocates space a prepared matrix (release with free) */
-   VMP_PMAT* vmp_pmat_alloc(MODULE*, nrows, ncols);
-   /** @brief allocates space for the resulting dft vector (release with free) */
-   VEC_ZNX_DFT* vec_znx_dft_alloc(MODULE*, size);
-   /** @brief allocates space for the resulting big coeff vector (release with free) */
-   VEC_ZNX_BIG* vec_znx_big_alloc(MODULE*, size);
+   /** @brief allocates space a prepared matrix (release with delete_vmp_pmat) */
+   VMP_PMAT* pmat = new_vmp_pmat(MODULE*, nrows, ncols);
+   /** @brief allocates space for the resulting dft vector (release with delete_vec_znx_dft) */
+   VEC_ZNX_DFT* vdft = new_vec_znx_dft(MODULE*, size);
+   /** @brief allocates space for the resulting big coeff vector (release with delete_vec_znx_big) */
+   VEC_ZNX_BIG* vbig = new_vec_znx_big(MODULE*, size);
+   
+   // it also is possible to use a standard allocation functions: 
+   // malloc/free, new int8_t[...]/delete[],
+   // or spqlios_alloc/spqlios_free
+   // in this case, the number of bytes to allocate are: 
+   
+   /** @brief number of bytes in a VMP_PMAT (for manual allocation) */
+   uint64_t bytes_of_vmp_pmat(const MODULE* module,           // N
+                              uint64_t nrows, uint64_t ncols); // dimensions
+   /** @brief number of bytes in a VEC_ZNX_DFT (for manual allocation) */
+   uint64_t bytes_of_vec_znx_dft(MODULE*, size);
+   /** @brief number of bytes in a VEC_ZNX_BIG (for manual allocation) */
+   uint64_t bytes_of_vec_znx_big(MODULE*, size);
    
    ```
 
